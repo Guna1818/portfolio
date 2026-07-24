@@ -35,7 +35,7 @@ Build a modern, responsive one-page portfolio website with a **creative-agency a
 - Title + tagline: "Building secure, scalable cloud infrastructure with 99.9% uptime."
 - CTA buttons: "View Projects" (scroll to projects) and "Download Resume" — style as pill buttons with magnetic hover.
 - Social icons (LinkedIn, GitHub, Email) — small, bottom corner or beside name.
-- Profile photo placeholder, subtly masked (circle or soft blob shape), positioned to balance the big type.
+- Profile photo placeholder, subtly masked (circle or soft blob shape)
 
 ### 2. About / Summary
 AWS Cloud Practitioner Essential certified Computer Science graduate with hands-on experience in cloud-based automation, technical documentation, performance optimization, and production support. Skilled in Git, CI/CD, Docker, TCP/IP, HTTP, DNS, troubleshooting, monitoring, and administration. Passionate about supporting reliable systems and secure, scalable cloud solutions.
