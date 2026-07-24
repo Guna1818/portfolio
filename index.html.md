@@ -102,7 +102,7 @@ AWS Cloud Practitioner Essential certified Computer Science graduate with hands-
 - Scroll-triggered fade/slide-up animations (Intersection Observer or CSS `@scroll-timeline`/JS fallback).
 - Bento-grid CSS layout (CSS Grid with varied cell spans) for Skills and Achievements sections.
 - Fully responsive: single column on mobile, bento grid stacks, nav collapses into hamburger.
-- Lightweight — no heavy frameworks required unless the tool defaults to React.
+- Lightweight — no heavy frameworks required unless the to
 
 ---
 
