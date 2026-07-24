@@ -101,7 +101,7 @@ AWS Cloud Practitioner Essential certified Computer Science graduate with hands-
 - Sticky nav bar (transparent, becomes solid/blurred on scroll) with smooth-scroll links to each section.
 - Scroll-triggered fade/slide-up animations (Intersection Observer or CSS `@scroll-timeline`/JS fallback).
 - Bento-grid CSS layout (CSS Grid with varied cell spans) for Skills and Achievements sections.
-- Fully responsive: single column on mobile, bento grid stacks, nav collapses into hamburger.
+- Fully responsive: single column on mobile, bento grid stacks.
 - Lightweight — no heavy frameworks required unless the to
 
 ---
